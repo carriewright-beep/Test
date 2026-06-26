@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "multitracks": {
+      "type": "http",
+      "url": "https://mcp.multitracks.com/mcp",
+      "oauth": {
+        "clientId": "mcp-claude-desktop"
+      }
+    }
+  }
+}
